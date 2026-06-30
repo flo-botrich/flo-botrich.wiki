@@ -1,12 +1,8 @@
-# Footer
 
-## _Footer
-
-### Custom Footer
-* Autor: flo-botrich
-* Kontakt: <span class="Mail">contact@flo-botrich.com</span>
-* Kontakt: [flo.botrich@example.com](mailto:flo.botrich@example.com)
-* Webseite: 
+### Über Florida Flo-Botrich
+* _**Autor:** flo-botrich_
+* [flo--botrich's Profilseite](https://github.com/flo-botrich)
+* [flo-botrich's Webseite:](https://flo-botrich.github.io/flo-botrich/)
 
 ---
-_Aktualisiert: 2026-05-09_
+_Aktualisiert: 2026-06-30_
